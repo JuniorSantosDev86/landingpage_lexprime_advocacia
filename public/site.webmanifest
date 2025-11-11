@@ -1,0 +1,21 @@
+{
+  "name": "LexPrime Advocacia",
+  "short_name": "LexPrime",
+  "start_url": "/",
+  "display": "minimal-ui",
+  "background_color": "#0b0b0c",
+  "theme_color": "#0b0b0c",
+  "description": "Proteção jurídica inteligente para empresas em expansão e momentos críticos.",
+  "icons": [
+    {
+      "src": "/logo1.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/og-image.svg",
+      "sizes": "1200x630",
+      "type": "image/svg+xml"
+    }
+  ]
+}
